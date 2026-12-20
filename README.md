@@ -58,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/aryansirtawar-007/Leetcode-question/tree/master/0020-valid-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/aryansirtawar-007/Leetcode-question/tree/master/0032-longest-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/aryansirtawar-007/Leetcode-question/tree/master/0042-trapping-rain-water) |
+| [0094-binary-tree-inorder-traversal](https://github.com/aryansirtawar-007/Leetcode-question/tree/master/0094-binary-tree-inorder-traversal) |
 | [0225-implement-stack-using-queues](https://github.com/aryansirtawar-007/Leetcode-question/tree/master/0225-implement-stack-using-queues) |
 | [0234-palindrome-linked-list](https://github.com/aryansirtawar-007/Leetcode-question/tree/master/0234-palindrome-linked-list) |
 ## Bracket Sequences
@@ -165,10 +166,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Tree
 |  |
 | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/aryansirtawar-007/Leetcode-question/tree/master/0094-binary-tree-inorder-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/aryansirtawar-007/Leetcode-question/tree/master/0104-maximum-depth-of-binary-tree) |
 ## Depth-First Search
 |  |
 | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/aryansirtawar-007/Leetcode-question/tree/master/0094-binary-tree-inorder-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/aryansirtawar-007/Leetcode-question/tree/master/0104-maximum-depth-of-binary-tree) |
 ## Breadth-First Search
 |  |
@@ -177,5 +180,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Tree
 |  |
 | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/aryansirtawar-007/Leetcode-question/tree/master/0094-binary-tree-inorder-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/aryansirtawar-007/Leetcode-question/tree/master/0104-maximum-depth-of-binary-tree) |
 <!---LeetCode Topics End-->
