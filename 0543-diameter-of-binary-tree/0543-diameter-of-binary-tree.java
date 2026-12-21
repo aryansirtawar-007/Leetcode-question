@@ -16,7 +16,7 @@
 class Solution {
     public int diameterOfBinaryTree(TreeNode root) {
         if(root==null){
-            return -1;
+            return 0;
         }
         int ld=diameterOfBinaryTree(root.left);
         int lht=height(root.left);
